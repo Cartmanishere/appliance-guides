@@ -1,39 +1,13 @@
-# Rice, better.
+# Appliance Guides
 
-An independent English guide to the Panasonic SR-N310E, written using the LiteLLM Simple English skill.
+Independent English guides for home appliances.
 
-## Open the guide
+- [Rice cookers: Panasonic SR-N310E](rice%20cookers/README.md)
 
-Open `index.html` in your browser. No installation or build is needed. Keep `styles.css`, `guide.js`, `assets/`, and `sources/` beside it.
+## Open the site
 
-The guide, photos, and original manual work offline. Links to Panasonic websites need an internet connection.
+Visit [Appliance Guides on GitHub Pages](https://cartmanishere.github.io/appliance-guides/), or open `index.html` in your browser to browse the guides offline. No build is needed.
 
-## What is inside
+## Add another guide
 
-- A first-cook walkthrough with Japanese labels next to English meanings.
-- A course finder with cooking times, capacity limits, water lines, and button sequences.
-- A translated, clickable control panel.
-- Timers, history, reheating, the pre-soaked shortcut, and automatic cooking features.
-- Four recipes from this model's manual.
-- Cleaning, error codes, and optional advanced settings.
-- A print layout that opens the extra instructions when JavaScript is enabled.
-
-## Sources
-
-`references.md` is the supplied reference list. Operating instructions come from the model-specific Panasonic manual in `sources/SR-N3E.pdf`. The product page and specification sheet support feature descriptions. The guide links to those sources and cites printed manual page numbers.
-
-The PDF has 21 pages, with most containing two printed pages. Button combinations were checked in rendered manual diagrams because text extraction omits some button icons. Research extracts and diagrams remain in `sources/`.
-
-Photographs belong to Panasonic and are included for this personal reference guide. This is not an official Panasonic translation.
-
-## Files
-
-- `index.html`: guide content.
-- `styles.css`: desktop, mobile, and print layouts.
-- `guide.js`: course finder, button explanations, and print behavior.
-- `assets/`: local Panasonic photographs.
-- `sources/`: original manual and supporting research.
-
-## Validation status
-
-Initial browser inspection started, then stopped at your request. Full interaction, mobile, and print testing has not been completed. The guide is ready for your review.
+Put its `index.html` and supporting files in a new folder. Add a link to it in the root `index.html`. GitHub Pages publishes from the root of `main`, so all guides share one site.
