@@ -1,0 +1,123 @@
+/* Hitachi guide components. The rice cooker sheet provides the site palette and base layout. */
+[hidden] { display: none !important; }
+.hero { min-height: 540px; }
+.hero h1 { font-size: clamp(56px, 6.3vw, 89px); }
+.hero-visual img { left: auto; width: 90%; max-width: 515px; margin: 22px auto 0; mix-blend-mode: normal; }
+.hero-visual .orbit { top: 3%; width: 80%; left: 10%; }
+.hero-spec { margin-top: 10px; }
+.quick-nav { margin-top: 24px; }
+figure { margin: 0; }
+figcaption { margin-top: 10px; color: var(--muted); font-size: 13px; }
+.safety p { font-size: 13px; }
+.cook-steps p, .detail-body, .section-heading > p { font-size: 15px; }
+.detail-body li + li { margin-top: 6px; }
+.try-strip { margin: 22px 0; }
+.section-source { margin-top: 22px; }
+.guide-grid, .feature-gallery, .recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.guide-grid, .feature-gallery { align-items: stretch; }
+.guide-card { min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); padding: 22px; }
+.guide-card h3 { margin-bottom: 9px; }
+.guide-card p { font-size: 15px; }
+.guide-card [lang="ja"] { font-size: 13px; color: var(--muted); }
+.plate-grid .guide-card { border-top: 2px solid var(--ink); }
+.plate-grid h3 { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.plate-grid svg { display: block; width: 100%; height: 112px; margin-bottom: 16px; fill: none; stroke: #a6b0a3; stroke-width: 2; stroke-linecap: round; background: var(--sage); }
+.plate-grid svg rect { stroke: var(--ink); }
+.plate-grid svg .tray { stroke: var(--accent); stroke-width: 8; }
+.panel-figure { background: var(--white); border: 1px solid var(--line); padding: 16px; }
+.panel-figure img { width: 100%; }
+.button-map { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; margin-top: 18px; }
+.button-map details { margin-top: 0; }
+.display-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 0; }
+.display-list dt { font-weight: 650; }
+.display-list dd { margin: 0; }
+.mode-meta { border-left: 3px solid var(--accent); background: var(--sage); padding: 10px 14px; }
+.mode-meta span { padding-inline: 4px; }
+.mode-list details { margin-top: 0; }
+.filter-bar { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(155px, .5fr) auto; align-items: end; gap: 8px 12px; margin: 24px 0 12px; }
+.filter-bar label { display: grid; gap: 4px; font-size: 13px; font-weight: 650; }
+.filter-bar input, .filter-bar select { min-width: 0; width: 100%; min-height: 42px; padding: 8px 10px; font: 16px var(--sans); color: var(--ink); background: var(--white); border: 1px solid #aab5a6; border-radius: var(--radius); }
+.filter-bar input:focus-visible, .filter-bar select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.filter-bar button { min-height: 42px; grid-area: auto; }
+.filter-count { grid-column: 1 / -1; margin: 0; font-size: 13px; color: var(--muted); }
+.table-hint { display: none; color: var(--muted); }
+#auto .table-scroll { max-height: 565px; border: 1px solid var(--line); }
+#menu-list { min-width: 590px; }
+#menu-list thead { position: sticky; top: 0; z-index: 1; background: var(--sage); }
+#menu-list caption { padding: 12px; background: var(--white); }
+#menu-list th[scope="row"] { font: 22px var(--serif); font-variant-numeric: tabular-nums; color: var(--accent); }
+#menu-list td small { display: block; color: var(--muted); }
+#menu-list td:last-child { white-space: nowrap; }
+.feature-gallery .guide-card { padding: 0; overflow: hidden; }
+.feature-gallery .guide-card img { width: 100%; aspect-ratio: 1.75; object-fit: cover; background: var(--sage); }
+.feature-gallery .guide-card > div { padding: 18px 20px 22px; }
+.feature-gallery .eyebrow, .recipe-card .eyebrow { font-size: 11px; color: var(--accent); margin-bottom: 8px; }
+.recipe-note { max-width: 82ch; }
+.recipe-grid { align-items: stretch; }
+.recipe-grid .recipe-card { margin: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+.recipe-grid .recipe-card[open] { grid-column: 1 / -1; border-top: 2px solid var(--accent); }
+.recipe-grid summary { display: flex; flex-direction: column; align-items: flex-start; min-height: 142px; padding: 17px 40px 17px 16px; }
+.recipe-grid summary::after { right: 15px; }
+.recipe-grid .recipe-card[open] summary { min-height: 0; border-bottom: 1px solid var(--line); }
+.recipe-title { font: 23px/1.2 var(--serif); margin-bottom: 8px; }
+.recipe-meta { margin-top: auto; font-size: 12px; color: var(--muted); }
+.recipe-grid .detail-body { display: flow-root; padding: 18px 20px 24px; max-width: none; }
+.recipe-grid .detail-body h3 { font-size: 17px; }
+.recipe-photo { float: right; width: min(35%, 275px); margin: 0 0 14px 20px; }
+.recipe-photo img { border-radius: var(--radius); }
+.recipe-tip { border-top: 1px solid var(--line); padding-top: 12px; }
+.hitachi-care figure img { border: 1px solid var(--line); border-radius: var(--radius); }
+#menu-58 .care-grid { grid-template-columns: 1fr minmax(110px, 190px); align-items: start; gap: 24px; }
+
+@media (max-width: 800px) {
+  .hero { min-height: 0; }
+  .hero h1 { font-size: clamp(48px, 7.2vw, 66px); letter-spacing: -.05em; }
+  .guide-grid { gap: 10px; }
+  .guide-card { padding: 16px; }
+  .feature-gallery, .recipe-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .topbar nav { gap: 8px; }
+  .topbar .brand { font-size: 19px; }
+  .topbar .brand svg { width: 25px; height: 25px; }
+  .topbar .print-button span { display: none; }
+  .table-hint { display: block; }
+  .hero-visual { min-height: 0; margin-top: 0; }
+  .hero-visual img { width: 82%; }
+  .hero-visual .orbit { top: 12%; width: 68%; left: 16%; }
+  .hero-spec { gap: 26px; }
+  .quick-nav { margin-top: 12px; }
+  .guide-grid, .button-map { grid-template-columns: 1fr; }
+  .filter-bar { grid-template-columns: minmax(0, 1fr) auto; }
+  .filter-bar label:first-child { grid-column: 1 / -1; }
+  .recipe-grid { gap: 8px; }
+  .recipe-grid summary { min-height: 156px; padding: 12px 24px 12px 12px; }
+  .recipe-grid summary::after { right: 8px; }
+  .recipe-title { font-size: 20px; }
+  .recipe-card[open] summary { padding-left: 16px; }
+  .recipe-photo { float: none; width: min(100%, 300px); margin: 0 0 15px; }
+  .feature-gallery .guide-card > div { padding: 12px; }
+  #menu-58 .care-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 360px) {
+  .hero h1 { font-size: 48px; }
+  .feature-gallery, .recipe-grid { grid-template-columns: 1fr; }
+  .recipe-grid summary { min-height: 0; }
+}
+@media print {
+  .hero { min-height: 0; }
+  .filter-bar, .table-hint, .feature-gallery, .panel-figure, .recipe-photo { display: none !important; }
+  #auto .table-scroll { max-height: none; overflow: visible; border: 0; }
+  #menu-list { min-width: 0; }
+  #menu-list thead { position: static; }
+  .recipe-grid, .button-map { display: block; }
+  .recipe-grid .recipe-card { margin: 10px 0; break-inside: auto; }
+  .recipe-grid summary { min-height: 0; break-after: avoid; }
+  .recipe-grid .detail-body { padding: 8px 12px; }
+  .section-heading > p, .detail-body, .cook-steps p { font-size: 10pt; }
+}

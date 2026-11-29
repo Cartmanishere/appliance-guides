@@ -3,6 +3,7 @@
 Independent English guides for home appliances.
 
 - [Rice cookers: Panasonic SR-N310E](rice%20cookers/README.md)
+- [Steam ovens: Hitachi MRO-S7E](hitachi-mro-s7e-guide.html) ([sources and maintenance notes](hitachi-mro-s7e/README.md))
 
 ## Open the site
 
